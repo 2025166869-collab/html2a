@@ -1,0 +1,177 @@
+*  
+    {box-sizing:border-box;}
+
+body
+    {
+        margin: 0;
+        font-family: arial;
+    }
+
+.header
+    {overflow: hidden;
+    background-color:  burlywood;
+    padding: 20px 20px;
+    }
+
+.header a
+    {
+        float: left;
+        text-align: center;
+        padding: 15px;
+        text-decoration: none;
+        color: black;
+        font-size: 18pt;
+        line-height: 25px;
+        border-radius: 5px;
+    }
+
+.header a:hover
+    {
+        background-color: aqua;
+        color:blue;
+    }
+
+
+.header-right
+    {
+        float: right;
+    }    
+
+h1
+    {
+        font-size:27pt;
+        color: aqua;
+    }
+
+div.coklat
+        {
+            color:brown;
+            font-family: tahoma;
+            margin-left: 50px;
+        }
+/* boxes */
+
+.box-a 
+    {
+        width: 25%;
+        height: 300px;
+        background-color: aqua;
+        float: left;
+        text-align: center;
+    }
+
+.box-b
+    {
+        width: 25%;
+        height: 300px;
+        background-color: bisque;
+        float: left;
+        text-align: center;
+    }
+
+.box-c
+    {
+        width: 25%;
+        height: 300px;
+        background-color: aqua;
+        float: left;
+        text-align: center;
+    }
+
+.box-d
+    {
+        width: 25%;
+        height: 300px;
+        background-color: bisque;
+        float: left;
+        text-align: center;
+    }
+
+.box-e 
+    {
+        width: 20%;
+        height: 300px;
+        background-color: aqua;
+        float: left;
+        text-align: center;
+    }
+
+.box-f
+    {
+        width: 20%;
+        height: 300px;
+        background-color: darkorchid;
+        float: left;
+        text-align: center;
+    }
+
+.box-g
+    {
+        width: 20%;
+        height: 300px;
+        background-color: darkcyan;
+        float: left;
+        text-align: center;
+    }
+
+.box-h
+    {
+     width: 20%;
+     height: 300px;
+     background-color: brown;
+     float: left;
+     text-align: center;   
+    }
+
+.box-i 
+    {
+        width: 20%;
+        height: 300px;
+        background-color: aquamarine;
+        float: left;
+        text-align: center;
+    }
+
+.box-j
+    {
+        width: 20%;
+        height: 300px;
+        background-color: cadetblue;
+        float: left;
+        text-align: center;
+    }
+
+table,tr,td,th
+    {
+        border-collapse: collapse;
+        border: 2px solid black;
+        padding: 20px;
+    }
+th
+    {
+         border-collapse: collapse;
+        border: 2px solid black;
+        background-color: aquamarine;
+    }
+
+.table-holder
+    {
+        padding: 20px;
+        margin: auto;
+        width: 50%;
+    }
+
+tr
+    {
+        background-color: azure;
+    }
+
+tr:nth-child(odd)
+    {
+        background-color: antiquewhite;
+    }
+
+tr:hover
+    {
+        background-color: brown;
+    }
